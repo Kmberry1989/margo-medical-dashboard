@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margo's Medical Dashboard - Veterinary Records</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="patient-info">
+                        <div class="patient-avatar">
+                            <i class="fas fa-cat"></i>
+                        </div>
+                        <div class="patient-details">
+                            <h1>Margo</h1>
+                            <p>Domestic Shorthaired Cat • Female Spayed • 2 years old</p>
+                            <div class="patient-meta">
+                                <span class="meta-item"><i class="fas fa-weight"></i> 7.6 lbs</span>
+                                <span class="meta-item"><i class="fas fa-calendar"></i> DOB: 01/18/2024</span>
+                                <span class="meta-item"><i class="fas fa-palette"></i> Tortoise</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="health-status">
+                        <div class="status-card">
+                            <div class="status-indicator status--warning"></div>
+                            <div class="status-text">
+                                <span class="status-label">Current Status</span>
+                                <span class="status-value">Under Treatment</span>
+                            </div>
+                        </div>
+                        <div class="alert-badges">
+                            <span class="alert-badge alert--high">Liver Monitoring</span>
+                            <span class="alert-badge alert--medium">Vaccines Due</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="dashboard-nav">
+            <div class="container">
+                <div class="nav-tabs">
+                    <button class="nav-tab active" data-tab="overview">
+                        <i class="fas fa-home"></i> Overview
+                    </button>
+                    <button class="nav-tab" data-tab="history">
+                        <i class="fas fa-history"></i> Medical History
+                    </button>
+                    <button class="nav-tab" data-tab="medications">
+                        <i class="fas fa-pills"></i> Medications
+                    </button>
+                    <button class="nav-tab" data-tab="labs">
+                        <i class="fas fa-microscope"></i> Lab Results
+                    </button>
+                    <button class="nav-tab" data-tab="vitals">
+                        <i class="fas fa-chart-line"></i> Vital Signs
+                    </button>
+                    <button class="nav-tab" data-tab="calendar">
+                        <i class="fas fa-calendar-alt"></i> Upcoming Care
+                    </button>
+                    <button class="nav-tab" data-tab="conditions">
+                        <i class="fas fa-heartbeat"></i> Conditions
+                    </button>
+                    <button class="nav-tab" data-tab="emergency">
+                        <i class="fas fa-exclamation-triangle"></i> Emergency
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <div class="container">
+                <!-- Overview Tab -->
+                <div class="tab-content active" id="overview">
+                    <div class="overview-grid">
+                        <div class="overview-card">
+                            <h3><i class="fas fa-user"></i> Owner Information</h3>
+                            <div class="owner-details">
+                                <p><strong>Name:</strong> Rochelle Berry</p>
+                                <p><strong>Address:</strong> 1205 S Locke St, Kokomo, IN 46902</p>
+                                <p><strong>Phone:</strong> 574-601-5652</p>
+                                <p><strong>Found as Stray:</strong> January 2025</p>
+                            </div>
+                        </div>
+                        
+                        <div class="overview-card">
+                            <h3><i class="fas fa-chart-bar"></i> Quick Stats</h3>
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <span class="stat-value">7.6 lbs</span>
+                                    <span class="stat-label">Current Weight</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">4</span>
+                                    <span class="stat-label">Active Medications</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">3</span>
+                                    <span class="stat-label">Ongoing Conditions</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-value">$1,911</span>
+                                    <span class="stat-label">Total Expenses</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="overview-card">
+                            <h3><i class="fas fa-exclamation-circle"></i> Critical Alerts</h3>
+                            <div class="alerts-list">
+                                <div class="alert-item alert--high">
+                                    <i class="fas fa-vial"></i>
+                                    <span>Liver enzyme monitoring required mid-March</span>
+                                </div>
+                                <div class="alert-item alert--medium">
+                                    <i class="fas fa-syringe"></i>
+                                    <span>RCP vaccine final dose due 02/21/2025</span>
+                                </div>
+                                <div class="alert-item alert--medium">
+                                    <i class="fas fa-search"></i>
+                                    <span>Fecal examination overdue</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="overview-card">
+                            <h3><i class="fas fa-stethoscope"></i> Recent Activity</h3>
+                            <div class="activity-timeline">
+                                <div class="activity-item">
+                                    <div class="activity-date">Feb 26, 2025</div>
+                                    <div class="activity-content">Emergency visit for vomiting with blood</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-date">Feb 07, 2025</div>
+                                    <div class="activity-content">Follow-up visit - tachycardia noted</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-date">Jan 22, 2025</div>
+                                    <div class="activity-content">Initial exam as found stray</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medical History Tab -->
+                <div class="tab-content" id="history">
+                    <div class="history-timeline">
+                        <div class="timeline-item emergency">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <div class="visit-header">
+                                    <h3>February 26, 2025 - Emergency Visit</h3>
+                                    <div class="visit-meta">
+                                        <span>VetCheck Pet Urgent Care Center</span>
+                                        <span>Dr. Kevin Sang</span>
+                                        <span class="cost">$1,590.25</span>
+                                    </div>
+                                </div>
+                                <div class="visit-details">
+                                    <p><strong>Chief Complaint:</strong> Vomiting with blood, potential toy stuffing ingestion</p>
+                                    <p><strong>Vitals:</strong> Temp 98.7°F, HR 237 bpm (elevated), RR 40 (elevated)</p>
+                                    <p><strong>Diagnoses:</strong> Gastroenteritis, Mild-moderate hepatocellular hepatopathy, Dehydration</p>
+                                    <p><strong>Treatment:</strong> IV Cerenia, SQ Famotidine, SQ fluids (40mL LRS)</p>
+                                    <p><strong>Diagnostics:</strong> CBC (normal), Chemistry panel (elevated liver enzymes), Abdominal radiographs</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item follow-up">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <div class="visit-header">
+                                    <h3>February 7, 2025 - Follow-up Visit</h3>
+                                    <div class="visit-meta">
+                                        <span>Jefferson Road Animal Hospital</span>
+                                        <span>Dr. Swart</span>
+                                    </div>
+                                </div>
+                                <div class="visit-details">
+                                    <p><strong>Chief Complaint:</strong> Not eating since ER visit, lethargic, hiding</p>
+                                    <p><strong>Vitals:</strong> Temp 98.8°F, HR 250-300 BPM (tachycardic)</p>
+                                    <p><strong>Diagnoses:</strong> Tachycardia, Dehydration</p>
+                                    <p><strong>Treatment:</strong> Additional radiographs with AI analysis</p>
+                                    <p><strong>Recommendation:</strong> Referral to 24-hour hospital</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item routine">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <div class="visit-header">
+                                    <h3>January 22, 2025 - New Patient Exam</h3>
+                                    <div class="visit-meta">
+                                        <span>Jefferson Road Animal Hospital</span>
+                                        <span>Dr. Corey Swart</span>
+                                        <span class="cost">$320.68</span>
+                                    </div>
+                                </div>
+                                <div class="visit-details">
+                                    <p><strong>Chief Complaint:</strong> Hair loss, vaccines needed - found as stray</p>
+                                    <p><strong>Vitals:</strong> Temperature and heart rate normal</p>
+                                    <p><strong>Diagnoses:</strong> Pyodermatitis (superficial), Periodontal disease (Grade I), Alopecia</p>
+                                    <p><strong>Treatment:</strong> Convenia injection (14-day antibiotic), Depo Medrol injection, Revolution Plus, Rabies vaccine, RCP Kitten Series 3</p>
+                                    <p><strong>Follow-up:</strong> 10-day recheck recommended</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medications Tab -->
+                <div class="tab-content" id="medications">
+                    <div class="medications-grid">
+                        <div class="medication-card active">
+                            <div class="med-header">
+                                <h3>Amoxicillin/Clavulanate</h3>
+                                <span class="med-status status--success">Active</span>
+                            </div>
+                            <div class="med-details">
+                                <p><strong>Dosage:</strong> 1mL every 12 hours</p>
+                                <p><strong>Route:</strong> Oral</p>
+                                <p><strong>Instructions:</strong> Give with food, keep refrigerated</p>
+                                <p><strong>Prescribed:</strong> 02/26/2025</p>
+                                <p><strong>Expires:</strong> 03/04/2025</p>
+                            </div>
+                        </div>
+
+                        <div class="medication-card active">
+                            <div class="med-header">
+                                <h3>Cerenia (Maropitant)</h3>
+                                <span class="med-status status--success">Active</span>
+                            </div>
+                            <div class="med-details">
+                                <p><strong>Dosage:</strong> Half tablet every 24 hours</p>
+                                <p><strong>Route:</strong> Oral</p>
+                                <p><strong>Instructions:</strong> Give on empty stomach</p>
+                                <p><strong>Next Dose:</strong> Evening of 02/27/2025</p>
+                                <p><strong>Prescribed:</strong> 02/26/2025</p>
+                            </div>
+                        </div>
+
+                        <div class="medication-card active">
+                            <div class="med-header">
+                                <h3>Denamarin</h3>
+                                <span class="med-status status--info">Ongoing</span>
+                            </div>
+                            <div class="med-details">
+                                <p><strong>Dosage:</strong> 1 tablet every 24 hours</p>
+                                <p><strong>Route:</strong> Oral</p>
+                                <p><strong>Instructions:</strong> Give on empty stomach, 1 hour before meals</p>
+                                <p><strong>Purpose:</strong> Liver support</p>
+                                <p><strong>Prescribed:</strong> 02/26/2025</p>
+                            </div>
+                        </div>
+
+                        <div class="medication-card prevention">
+                            <div class="med-header">
+                                <h3>Revolution Plus</h3>
+                                <span class="med-status status--info">Prevention</span>
+                            </div>
+                            <div class="med-details">
+                                <p><strong>Dosage:</strong> Apply every 30 days</p>
+                                <p><strong>Route:</strong> Topical</p>
+                                <p><strong>Instructions:</strong> Year-round prevention</p>
+                                <p><strong>Purpose:</strong> Heartworm, flea, tick, intestinal parasite prevention</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lab Results Tab -->
+                <div class="tab-content" id="labs">
+                    <div class="labs-container">
+                        <div class="lab-section">
+                            <h3>Complete Blood Count (CBC) - February 26, 2025</h3>
+                            <div class="lab-table">
+                                <div class="lab-row">
+                                    <span class="lab-test">White Blood Cells (WBC)</span>
+                                    <span class="lab-value normal">14.21</span>
+                                    <span class="lab-range">3.66-16.31 10³/µL</span>
+                                    <span class="lab-status status--success">Normal</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">Red Blood Cells (RBC)</span>
+                                    <span class="lab-value normal">9.51</span>
+                                    <span class="lab-range">6.71-11.97 10⁶/µL</span>
+                                    <span class="lab-status status--success">Normal</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">Hematocrit (HCT)</span>
+                                    <span class="lab-value normal">42.1</span>
+                                    <span class="lab-range">30.3-49.7 %</span>
+                                    <span class="lab-status status--success">Normal</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">Hemoglobin (HGB)</span>
+                                    <span class="lab-value normal">14.5</span>
+                                    <span class="lab-range">10.5-16.9 g/dL</span>
+                                    <span class="lab-status status--success">Normal</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">Platelets (PLT)</span>
+                                    <span class="lab-value normal">269</span>
+                                    <span class="lab-range">100-518 10³/µL</span>
+                                    <span class="lab-status status--success">Normal</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lab-section">
+                            <h3>Chemistry Panel - February 26, 2025</h3>
+                            <div class="lab-table">
+                                <div class="lab-row">
+                                    <span class="lab-test">BUN</span>
+                                    <span class="lab-value normal">27.6</span>
+                                    <span class="lab-range">15.0-32.0 mg/dL</span>
+                                    <span class="lab-status status--success">Normal</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">Creatinine</span>
+                                    <span class="lab-value low">0.7</span>
+                                    <span class="lab-range">0.8-1.8 mg/dL</span>
+                                    <span class="lab-status status--info">Low</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">Glucose</span>
+                                    <span class="lab-value high">212</span>
+                                    <span class="lab-range">70-130 mg/dL</span>
+                                    <span class="lab-status status--warning">High</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">ALT</span>
+                                    <span class="lab-value high">152</span>
+                                    <span class="lab-range">0-100 U/L</span>
+                                    <span class="lab-status status--warning">High</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">AST</span>
+                                    <span class="lab-value high">62</span>
+                                    <span class="lab-range">0-50 U/L</span>
+                                    <span class="lab-status status--warning">High</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">Total Protein</span>
+                                    <span class="lab-value normal">6.5</span>
+                                    <span class="lab-range">6.0-8.0 g/dL</span>
+                                    <span class="lab-status status--success">Normal</span>
+                                </div>
+                                <div class="lab-row">
+                                    <span class="lab-test">Albumin</span>
+                                    <span class="lab-value normal">2.9</span>
+                                    <span class="lab-range">2.3-3.5 g/dL</span>
+                                    <span class="lab-status status--success">Normal</span>
+                                </div>
+                            </div>
+                            <div class="lab-interpretation">
+                                <h4>Interpretation:</h4>
+                                <p class="interpretation-text">Mild to moderate hepatocellular hepatopathy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vital Signs Tab -->
+                <div class="tab-content" id="vitals">
+                    <div class="vitals-container">
+                        <div class="chart-container" style="position: relative; height: 400px;">
+                            <canvas id="weightChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Upcoming Care Tab -->
+                <div class="tab-content" id="calendar">
+                    <div class="calendar-container">
+                        <div class="care-item priority-high">
+                            <div class="care-icon"><i class="fas fa-vial"></i></div>
+                            <div class="care-details">
+                                <h4>Comprehensive blood work recheck</h4>
+                                <p class="care-date">Due: February 27, 2026</p>
+                                <span class="priority-badge priority--high">High Priority</span>
+                            </div>
+                        </div>
+                        
+                        <div class="care-item priority-high">
+                            <div class="care-icon"><i class="fas fa-chart-line"></i></div>
+                            <div class="care-details">
+                                <h4>Liver enzyme monitoring</h4>
+                                <p class="care-date">Due: Mid-March 2025</p>
+                                <span class="priority-badge priority--high">High Priority</span>
+                            </div>
+                        </div>
+
+                        <div class="care-item priority-medium">
+                            <div class="care-icon"><i class="fas fa-syringe"></i></div>
+                            <div class="care-details">
+                                <h4>RCP Kitten vaccine final</h4>
+                                <p class="care-date">Due: February 21, 2025</p>
+                                <span class="priority-badge priority--medium">Medium Priority</span>
+                            </div>
+                        </div>
+
+                        <div class="care-item priority-medium">
+                            <div class="care-icon"><i class="fas fa-search"></i></div>
+                            <div class="care-details">
+                                <h4>Fecal parasite examination</h4>
+                                <p class="care-date">Status: Overdue</p>
+                                <span class="priority-badge priority--medium">Medium Priority</span>
+                            </div>
+                        </div>
+
+                        <div class="care-item priority-low">
+                            <div class="care-icon"><i class="fas fa-stethoscope"></i></div>
+                            <div class="care-details">
+                                <h4>Wellness visit</h4>
+                                <p class="care-date">Due: February 7, 2026</p>
+                                <span class="priority-badge priority--low">Low Priority</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conditions Tab -->
+                <div class="tab-content" id="conditions">
+                    <div class="conditions-container">
+                        <div class="condition-card">
+                            <div class="condition-header">
+                                <h3>Alopecia/Pyodermatitis</h3>
+                                <span class="condition-status status--success">Improving</span>
+                            </div>
+                            <div class="condition-details">
+                                <p><strong>First Noted:</strong> January 22, 2025</p>
+                                <p><strong>Treatment:</strong> Convenia antibiotic, Depo Medrol</p>
+                                <p><strong>Monitoring:</strong> Hair regrowth noted, barbering still present</p>
+                            </div>
+                        </div>
+
+                        <div class="condition-card">
+                            <div class="condition-header">
+                                <h3>Hepatocellular Hepatopathy</h3>
+                                <span class="condition-status status--warning">Mild to Moderate</span>
+                            </div>
+                            <div class="condition-details">
+                                <p><strong>First Noted:</strong> February 26, 2025</p>
+                                <p><strong>Treatment:</strong> Denamarin (liver support)</p>
+                                <p><strong>Monitoring:</strong> Recheck liver enzymes in 2 weeks</p>
+                            </div>
+                        </div>
+
+                        <div class="condition-card">
+                            <div class="condition-header">
+                                <h3>Periodontal Disease</h3>
+                                <span class="condition-status status--info">Grade I</span>
+                            </div>
+                            <div class="condition-details">
+                                <p><strong>First Noted:</strong> January 22, 2025</p>
+                                <p><strong>Treatment:</strong> None currently</p>
+                                <p><strong>Monitoring:</strong> Routine dental care needed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emergency Tab -->
+                <div class="tab-content" id="emergency">
+                    <div class="emergency-container">
+                        <div class="emergency-section">
+                            <h3><i class="fas fa-exclamation-triangle"></i> Critical Monitoring Parameters</h3>
+                            <div class="monitoring-list">
+                                <div class="monitoring-item">
+                                    <i class="fas fa-times-circle text-danger"></i>
+                                    <span>Vomiting frequency (>2x in 24 hours = emergency)</span>
+                                </div>
+                                <div class="monitoring-item">
+                                    <i class="fas fa-utensils text-warning"></i>
+                                    <span>Appetite (inappetence >24 hours = concern)</span>
+                                </div>
+                                <div class="monitoring-item">
+                                    <i class="fas fa-battery-quarter text-warning"></i>
+                                    <span>Energy level (excessive lethargy = concern)</span>
+                                </div>
+                                <div class="monitoring-item">
+                                    <i class="fas fa-vial text-danger"></i>
+                                    <span>Liver enzyme levels (recheck in 2 weeks)</span>
+                                </div>
+                                <div class="monitoring-item">
+                                    <i class="fas fa-heartbeat text-warning"></i>
+                                    <span>Heart rate (tachycardia noted - monitor)</span>
+                                </div>
+                                <div class="monitoring-item">
+                                    <i class="fas fa-tint text-info"></i>
+                                    <span>Hydration status (history of dehydration)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="emergency-section">
+                            <h3><i class="fas fa-phone"></i> Emergency Contacts</h3>
+                            <div class="contact-list">
+                                <div class="contact-item">
+                                    <h4>Primary Veterinarian</h4>
+                                    <p>Jefferson Road Animal Hospital</p>
+                                    <p>Dr. Corey Swart</p>
+                                    <p class="contact-phone"><i class="fas fa-phone"></i> (Contact info not available)</p>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <h4>Emergency Clinic</h4>
+                                    <p>VetCheck Pet Urgent Care Center</p>
+                                    <p>Dr. Kevin Sang</p>
+                                    <p class="contact-phone"><i class="fas fa-phone"></i> (Contact info not available)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="emergency-section">
+                            <h3><i class="fas fa-dollar-sign"></i> Financial Summary</h3>
+                            <div class="financial-summary">
+                                <div class="financial-item">
+                                    <span class="financial-label">Total Expenses:</span>
+                                    <span class="financial-value">$1,910.93</span>
+                                </div>
+                                <div class="financial-item">
+                                    <span class="financial-label">Payment Method:</span>
+                                    <span class="financial-value">CareCredit</span>
+                                </div>
+                                <div class="financial-breakdown">
+                                    <h4>Breakdown:</h4>
+                                    <div class="breakdown-item">
+                                        <span>01/22/2025: $320.68 - Initial exam, vaccines, treatments</span>
+                                    </div>
+                                    <div class="breakdown-item">
+                                        <span>02/26/2025: $1,590.25 - Emergency care, diagnostics, medications</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

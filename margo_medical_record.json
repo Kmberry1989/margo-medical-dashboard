@@ -1,0 +1,298 @@
+{
+  "basic_info": {
+    "patient_name": "Margo",
+    "species": "Feline",
+    "breed": "Domestic Shorthaired Cat",
+    "sex": "Female Spayed",
+    "date_of_birth": "01/18/2024",
+    "age": "2 years (approx)",
+    "color": "Tortoise",
+    "microchip": "None",
+    "owner_name": "Rochelle Berry",
+    "owner_address": "1205 S Locke St, Kokomo, IN 46902",
+    "owner_phone": "574-601-5652",
+    "found_as_stray": "Yes - January 2025"
+  },
+  "weight_tracking": [
+    {
+      "date": "01/22/2025",
+      "weight_lbs": 8.0,
+      "bcs": "5/9",
+      "notes": "Initial exam"
+    },
+    {
+      "date": "02/07/2025",
+      "weight_lbs": 7.5,
+      "bcs": "5/9",
+      "notes": "Follow-up after ER visit"
+    },
+    {
+      "date": "02/26/2025",
+      "weight_lbs": 7.6,
+      "bcs": "5/9",
+      "notes": "ER visit - dehydrated"
+    }
+  ],
+  "medical_visits": [
+    {
+      "date": "01/22/2025",
+      "clinic": "Jefferson Road Animal Hospital",
+      "veterinarian": "Dr. Corey Swart",
+      "visit_type": "New Patient Exam",
+      "chief_complaint": "Hair loss, vaccines needed - found as stray",
+      "temperature": "Normal",
+      "heart_rate": "Normal",
+      "diagnoses": "Pyoderma (superficial), Periodontal disease (Grade I), Alopecia",
+      "treatments": "Convenia injection (14-day antibiotic), Depo Medrol injection, Revolution Plus, Rabies vaccine, RCP Kitten Series 3",
+      "cost": "$320.68",
+      "follow_up": "10-day recheck recommended"
+    },
+    {
+      "date": "02/26/2025",
+      "clinic": "VetCheck Pet Urgent Care Center",
+      "veterinarian": "Dr. Kevin Sang",
+      "visit_type": "Emergency/Urgent Care",
+      "chief_complaint": "Vomiting with blood, potential toy stuffing ingestion",
+      "temperature": "98.7\u00b0F",
+      "heart_rate": "237 bpm (elevated)",
+      "respiration": "40 (elevated)",
+      "diagnoses": "Gastroenteritis, Mild-moderate hepatocellular hepatopathy, Dehydration",
+      "treatments": "IV Cerenia, SQ Famotidine, SQ fluids (40mL LRS)",
+      "diagnostics": "CBC (normal), Chemistry panel (elevated liver enzymes), Abdominal radiographs",
+      "cost": "$1,590.25",
+      "prognosis": "Fair"
+    },
+    {
+      "date": "02/07/2025",
+      "clinic": "Jefferson Road Animal Hospital",
+      "veterinarian": "Dr. Swart",
+      "visit_type": "Follow-up",
+      "chief_complaint": "Not eating since ER visit, lethargic, hiding",
+      "temperature": "98.8\u00b0F",
+      "heart_rate": "250-300 BPM (tachycardic)",
+      "diagnoses": "Tachycardia, Dehydration",
+      "treatments": "Additional radiographs with AI analysis",
+      "recommendation": "Referral to 24-hour hospital",
+      "radiology_findings": "Gastric distension noted"
+    }
+  ],
+  "current_medications": [
+    {
+      "medication": "Amoxicillin/Clavulanate 62.5mg/mL",
+      "dosage": "1mL every 12 hours",
+      "route": "Oral",
+      "instructions": "Give with food, keep refrigerated",
+      "duration": "Until gone",
+      "prescribed_date": "02/26/2025",
+      "expiration": "03/04/2025"
+    },
+    {
+      "medication": "Cerenia (Maropitant) 16mg tablets",
+      "dosage": "Half tablet every 24 hours",
+      "route": "Oral",
+      "instructions": "Give on empty stomach",
+      "duration": "As directed",
+      "prescribed_date": "02/26/2025",
+      "next_dose": "Evening of 02/27/2025"
+    },
+    {
+      "medication": "Denamarin (S-Adenosylmethionine/Silybin)",
+      "dosage": "1 tablet every 24 hours",
+      "route": "Oral",
+      "instructions": "Give on empty stomach, 1 hour before meals",
+      "duration": "Ongoing",
+      "prescribed_date": "02/26/2025",
+      "purpose": "Liver support"
+    },
+    {
+      "medication": "Revolution Plus",
+      "dosage": "Apply every 30 days",
+      "route": "Topical",
+      "instructions": "Year-round prevention",
+      "purpose": "Heartworm, flea, tick, intestinal parasite prevention"
+    }
+  ],
+  "laboratory_results": {
+    "02/26/2025_CBC": {
+      "WBC": {
+        "value": 14.21,
+        "range": "3.66-16.31",
+        "units": "10\u00b3/\u00b5L",
+        "status": "Normal"
+      },
+      "RBC": {
+        "value": 9.51,
+        "range": "6.71-11.97",
+        "units": "10\u2076/\u00b5L",
+        "status": "Normal"
+      },
+      "HCT": {
+        "value": 42.1,
+        "range": "30.3-49.7",
+        "units": "%",
+        "status": "Normal"
+      },
+      "HGB": {
+        "value": 14.5,
+        "range": "10.5-16.9",
+        "units": "g/dL",
+        "status": "Normal"
+      },
+      "PLT": {
+        "value": 269,
+        "range": "100-518",
+        "units": "10\u00b3/\u00b5L",
+        "status": "Normal"
+      }
+    },
+    "02/26/2025_Chemistry": {
+      "BUN": {
+        "value": 27.6,
+        "range": "15.0-32.0",
+        "units": "mg/dL",
+        "status": "Normal"
+      },
+      "Creatinine": {
+        "value": 0.7,
+        "range": "0.8-1.8",
+        "units": "mg/dL",
+        "status": "Low"
+      },
+      "Glucose": {
+        "value": 212,
+        "range": "70-130",
+        "units": "mg/dL",
+        "status": "High"
+      },
+      "ALT": {
+        "value": 152,
+        "range": "0-100",
+        "units": "U/L",
+        "status": "High"
+      },
+      "AST": {
+        "value": 62,
+        "range": "0-50",
+        "units": "U/L",
+        "status": "High"
+      },
+      "Total_Protein": {
+        "value": 6.5,
+        "range": "6.0-8.0",
+        "units": "g/dL",
+        "status": "Normal"
+      },
+      "Albumin": {
+        "value": 2.9,
+        "range": "2.3-3.5",
+        "units": "g/dL",
+        "status": "Normal"
+      },
+      "interpretation": "Mild to moderate hepatocellular hepatopathy"
+    }
+  },
+  "ongoing_conditions": [
+    {
+      "condition": "Alopecia/Pyodermatitis",
+      "status": "Improving with treatment",
+      "first_noted": "01/22/2025",
+      "treatment": "Convenia antibiotic, Depo Medrol",
+      "monitoring": "Hair regrowth noted, barbering still present"
+    },
+    {
+      "condition": "Hepatocellular Hepatopathy",
+      "severity": "Mild to moderate",
+      "first_noted": "02/26/2025",
+      "treatment": "Denamarin (liver support)",
+      "monitoring": "Recheck liver enzymes in 2 weeks"
+    },
+    {
+      "condition": "Periodontal Disease",
+      "grade": "Grade I",
+      "first_noted": "01/22/2025",
+      "treatment": "None currently",
+      "monitoring": "Routine dental care needed"
+    }
+  ],
+  "vaccination_status": {
+    "rabies": {
+      "date": "01/22/2025",
+      "due_date": "01/22/2026",
+      "status": "Current"
+    },
+    "rcp_kitten_series": {
+      "started": "01/22/2025",
+      "next_due": "02/21/2025",
+      "status": "In progress"
+    },
+    "fecal_exam": {
+      "recommended": "Yes",
+      "last_done": "Not completed",
+      "due": "Overdue"
+    }
+  },
+  "dietary_information": {
+    "current_diet": "Royal Canin Feline Gastrointestinal Low Fat",
+    "feeding_instructions": "1 can per day divided into 2-3 small meals",
+    "transition_plan": "Mix 50% GI food with 50% regular food for gradual transition",
+    "previous_diet": "Purina One Sensitive Skin & Stomach",
+    "dietary_notes": "Abrupt diet change contributed to GI upset"
+  },
+  "critical_monitoring_parameters": [
+    "Vomiting frequency (>2x in 24 hours = emergency)",
+    "Appetite (inappetence >24 hours = concern)",
+    "Energy level (excessive lethargy = concern)",
+    "Liver enzyme levels (recheck in 2 weeks)",
+    "Heart rate (tachycardia noted - monitor)",
+    "Hydration status (history of dehydration)"
+  ],
+  "upcoming_care": [
+    {
+      "item": "Comprehensive blood work recheck",
+      "due_date": "02/27/2026",
+      "priority": "High"
+    },
+    {
+      "item": "Liver enzyme monitoring",
+      "due_date": "Mid-March 2025",
+      "priority": "High"
+    },
+    {
+      "item": "RCP Kitten vaccine final",
+      "due_date": "02/21/2025",
+      "priority": "Medium"
+    },
+    {
+      "item": "Fecal parasite examination",
+      "due_date": "Overdue",
+      "priority": "Medium"
+    },
+    {
+      "item": "Wellness visit",
+      "due_date": "02/07/2026",
+      "priority": "Low"
+    },
+    {
+      "item": "Abdominal ultrasound",
+      "due_date": "If condition worsens",
+      "priority": "Conditional"
+    }
+  ],
+  "financial_summary": {
+    "total_spent": "$1,910.93",
+    "payment_method": "CareCredit",
+    "insurance": "None noted",
+    "breakdown": [
+      {
+        "date": "01/22/2025",
+        "amount": "$320.68",
+        "services": "Initial exam, vaccines, treatments"
+      },
+      {
+        "date": "02/26/2025",
+        "amount": "$1,590.25",
+        "services": "Emergency care, diagnostics, medications"
+      }
+    ]
+  }
+}
